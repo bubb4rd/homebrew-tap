@@ -1,6 +1,6 @@
 cask "glassusage" do
-  version "1.6.5"
-  sha256 "5153f4f747004cb39648fa9ac0c51ac940159326be144ddad06ad8842ff33b7e"
+  version "1.7.0"
+  sha256 "9eeed0d6ac19279102749fb926cc47d7a39607128873e7542cb117875ce702ec"
 
   url "https://github.com/bubb4rd/GlassUsage/releases/download/v#{version}/GlassUsage-#{version}.zip"
   name "GlassUsage"
